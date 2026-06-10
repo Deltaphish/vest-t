@@ -1,0 +1,33 @@
+{
+  "name": "väst-t",
+  "author": "MakeAwesomeHappen",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "väst-t",
+    "uuid": "35d37461-c21c-437b-aea1-93b1e008093f",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "dummy",
+      "Station"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}
